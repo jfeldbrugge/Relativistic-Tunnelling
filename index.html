@@ -100,17 +100,31 @@ complex plane, which solve <span class="math inline">\(\Delta t =
 \varepsilon N(\varepsilon)\)</span> on the sheets of the closed-form
 lapse. The middle panel shows the Borel plane, with each worldline at
 the absolute position <span class="math inline">\(\tau =
--\mathrm{i}S\)</span> and a trail of its past positions. The relevant
-worldline is red, the others grey. The dashed line is the Stokes ray of
-the relevant worldline, <span class="math inline">\(\mathrm{Im}\,\tau =
-\mathrm{Im}\,\tau_r\)</span> with <span
-class="math inline">\(\mathrm{Re}\,\tau &gt;
+-\mathrm{i}S\)</span> and a trail of its past positions. The dashed line
+is the Stokes ray of each relevant worldline, <span
+class="math inline">\(\mathrm{Im}\,\tau = \mathrm{Im}\,\tau_r\)</span>
+with <span class="math inline">\(\mathrm{Re}\,\tau &gt;
 \mathrm{Re}\,\tau_r\)</span>. A worldline can change its weight only
 where it crosses this ray, where it is subdominant to the relevant one.
-The crossing is a necessary condition, and the animations do not yet
-draw the adjacency edges that decide whether the jump occurs. The right
-panel shows the path in <span class="math inline">\((\theta, v)\)</span>
-and the ratio of the exact propagator to the one-loop term <span
+The crossing is a necessary condition. Whether the jump occurs depends
+on the Stokes constant <span class="math inline">\(K_{jl}\)</span>
+between the two worldlines, the residue of the Borel transform of the
+series of <span class="math inline">\(j\)</span> at the singularity of
+<span class="math inline">\(l\)</span>. The animations at <span
+class="math inline">\(x_0 = -5\)</span> draw these constants as red
+adjacency edges. At the final event the Borel–Padé analysis of the
+series of each worldline measures them, and the higher-order Stokes
+update <span class="math inline">\(K_{jl} \to K_{jl} \pm
+K_{jk}K_{kl}\)</span> carries them back along the path, wherever a
+worldline crosses the edge between two others. When a worldline crosses
+the Stokes ray of a relevant one with a nonzero edge, the South-East
+rule <span class="math inline">\(n_l \to n_l \pm n_jK_{jl}\)</span>
+fires: the edge glows gold, a label gives the new weight, and the
+animation pauses. The box in the middle panel lists the relevant
+worldlines and their weights. In the normalisation continued along the
+homotopy the constants come out as Gaussian integers. The right panel
+shows the path in <span class="math inline">\((\theta, v)\)</span> and
+the ratio of the exact propagator to the one-loop term <span
 class="math inline">\(A\,e^{\mathrm{i}S/\hbar}\)</span> of the relevant
 worldline at <span class="math inline">\(\hbar = 0.5\)</span>, which
 tends to <span class="math inline">\(1\)</span> when the relevant
@@ -218,11 +232,17 @@ alone to <span class="math inline">\(1.4\times10^{-5}\)</span> at <span
 class="math inline">\(1/\hbar = 4\)</span>, so the free worldline indeed
 delivers the only relevant worldline.</p>
 <p><strong>Referenced in:</strong> Section IX</p>
+<p>The Borel–Padé analysis at the final event finds the edges <span
+class="math inline">\(K = \pm1\)</span> between the real crossing and
+its two complex neighbours. Carried back along the path, no nonzero edge
+leads from the real crossing to a worldline on its Stokes ray, so
+nothing fires, and the real crossing stays the only relevant worldline,
+with <span class="math inline">\(n = 1\)</span>.</p>
 <p><strong>Animation:</strong> <a
-href="figures/wp4_homotopy_x5_T14.mp4">wp4_homotopy_x5_T14.mp4</a></p>
+href="figures/wp6_homotopy_x5_T14.mp4">wp6_homotopy_x5_T14.mp4</a></p>
 <figure>
-<video src="figures/wp4_homotopy_x5_T14.mp4" style="width:100.0%"
-controls=""><a href="figures/wp4_homotopy_x5_T14.mp4">The homotopy for
+<video src="figures/wp6_homotopy_x5_T14.mp4" style="width:100.0%"
+controls=""><a href="figures/wp6_homotopy_x5_T14.mp4">The homotopy for
 the crossing at (-5, 5, 14)</a></video>
 <figcaption aria-hidden="true">The homotopy for the crossing at (-5, 5,
 14)</figcaption>
@@ -252,11 +272,26 @@ Stokes jump switches it on. At the end it dominates the complex
 worldline by <span class="math inline">\(e^{-1.87/\hbar}\)</span>, and
 both are relevant.</p>
 <p><strong>Referenced in:</strong> Section IX</p>
+<p>The animation shows the jump. The Borel–Padé sum of the series of the
+complex worldline, at order 44, finds the real crossing in its Borel
+plane with the Stokes constant <span class="math inline">\(1.02 \pm
+0.02\)</span>, which the continuation along the path turns into <span
+class="math inline">\(-1\)</span>. At <span class="math inline">\(\theta
+= 0.577\cdot\pi/2\)</span> the real crossing, <span
+class="math inline">\(m_0\)</span>, crosses the Stokes ray of the
+complex worldline, <span class="math inline">\(m_1\)</span>, the edge
+glows, and the South-East rule sets <span class="math inline">\(n_0 =
+-1\)</span>. The continued amplitude of <span
+class="math inline">\(m_0\)</span> carries a sign against the principal
+branch, so both worldlines enter the propagator with the same weight, as
+the exact propagator demands. The ratio in the right panel refers to
+<span class="math inline">\(m_1\)</span> alone and grows once the real
+crossing dominates.</p>
 <p><strong>Animation:</strong> <a
-href="figures/wp4_homotopy_x5_T22.mp4">wp4_homotopy_x5_T22.mp4</a></p>
+href="figures/wp6_homotopy_x5_T22.mp4">wp6_homotopy_x5_T22.mp4</a></p>
 <figure>
-<video src="figures/wp4_homotopy_x5_T22.mp4" style="width:100.0%"
-controls=""><a href="figures/wp4_homotopy_x5_T22.mp4">The homotopy for
+<video src="figures/wp6_homotopy_x5_T22.mp4" style="width:100.0%"
+controls=""><a href="figures/wp6_homotopy_x5_T22.mp4">The homotopy for
 the long crossing time at (-5, 5, 22)</a></video>
 <figcaption aria-hidden="true">The homotopy for the long crossing time
 at (-5, 5, 22)</figcaption>

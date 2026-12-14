@@ -26,7 +26,7 @@ S_{\theta, v}[t, x; n] = \int_0^1 \left[\frac{-e^{-\mathrm{i}\theta}\,\dot t^{2}
 $$
 and the deformed propagator equals the Feynman propagator at the complex time difference $e^{-\mathrm{i}\theta}T$, which a spectral sum over the scattering states of the barrier evaluates exactly. At $\theta = \pi/2$ the weight $e^{\mathrm{i}S/\hbar}$ is real and bounded, because $\frac12 + V > 0$. With the barrier switched off there, the integral is Gaussian and the free Euclidean worldline, with $S = \mathrm{i}\sqrt{T^2 + \Delta x^2}$, is its only saddle point. The path has two legs, shown in the right panel. Leg A raises the barrier from $v = 0.002$ to $v = 0.5$ at $\theta = \pi/2$, while the weight stays real. Leg C rotates $\theta$ from $\pi/2$ to $0$ at $v = 0.5$, back to real time. Any path between the same endpoints ends in the same set of contributing worldlines, since the decomposition of the real integration cycle into steepest-descent cycles at the end is unique. Paths differ only in where the Stokes jumps occur.
 
-The left panel shows the energies $\varepsilon$ of all worldlines in the complex plane, which solve $\Delta t = \varepsilon N(\varepsilon)$ on the sheets of the closed-form lapse. The middle panel shows the Borel plane, with each worldline at the absolute position $\tau = -\mathrm{i}S$ and a trail of its past positions. The relevant worldline is red, the others grey. The dashed line is the Stokes ray of the relevant worldline, $\mathrm{Im}\,\tau = \mathrm{Im}\,\tau_r$ with $\mathrm{Re}\,\tau > \mathrm{Re}\,\tau_r$. A worldline can change its weight only where it crosses this ray, where it is subdominant to the relevant one. The crossing is a necessary condition, and the animations do not yet draw the adjacency edges that decide whether the jump occurs. The right panel shows the path in $(\theta, v)$ and the ratio of the exact propagator to the one-loop term $A\,e^{\mathrm{i}S/\hbar}$ of the relevant worldline at $\hbar = 0.5$, which tends to $1$ when the relevant worldline alone builds the propagator.
+The left panel shows the energies $\varepsilon$ of all worldlines in the complex plane, which solve $\Delta t = \varepsilon N(\varepsilon)$ on the sheets of the closed-form lapse. The middle panel shows the Borel plane, with each worldline at the absolute position $\tau = -\mathrm{i}S$ and a trail of its past positions. The dashed line is the Stokes ray of each relevant worldline, $\mathrm{Im}\,\tau = \mathrm{Im}\,\tau_r$ with $\mathrm{Re}\,\tau > \mathrm{Re}\,\tau_r$. A worldline can change its weight only where it crosses this ray, where it is subdominant to the relevant one. The crossing is a necessary condition. Whether the jump occurs depends on the Stokes constant $K_{jl}$ between the two worldlines, the residue of the Borel transform of the series of $j$ at the singularity of $l$. The animations at $x_0 = -5$ draw these constants as red adjacency edges. At the final event the Borel–Padé analysis of the series of each worldline measures them, and the higher-order Stokes update $K_{jl} \to K_{jl} \pm K_{jk}K_{kl}$ carries them back along the path, wherever a worldline crosses the edge between two others. When a worldline crosses the Stokes ray of a relevant one with a nonzero edge, the South-East rule $n_l \to n_l \pm n_jK_{jl}$ fires: the edge glows gold, a label gives the new weight, and the animation pauses. The box in the middle panel lists the relevant worldlines and their weights. In the normalisation continued along the homotopy the constants come out as Gaussian integers. The right panel shows the path in $(\theta, v)$ and the ratio of the exact propagator to the one-loop term $A\,e^{\mathrm{i}S/\hbar}$ of the relevant worldline at $\hbar = 0.5$, which tends to $1$ when the relevant worldline alone builds the propagator.
 
 The closed-form action fixes each worldline only up to its windings about the poles of the barrier at $x = \mathrm{i}\pi/2 + \mathrm{i}\pi k$, each of which shifts $\tau$ by $2\pi\sqrt{2v}$. The homotopy follows the winding by continuity from its start, so a grey track may show a member of the tower other than the one that ends at the final event (Section VIII of the notes).
 
@@ -74,9 +74,11 @@ The closed-form action fixes each worldline only up to its windings about the po
 
 **Referenced in:** Section IX
 
-**Animation:** [wp4_homotopy_x5_T14.mp4](figures/wp4_homotopy_x5_T14.mp4)
+The Borel–Padé analysis at the final event finds the edges $K = \pm1$ between the real crossing and its two complex neighbours. Carried back along the path, no nonzero edge leads from the real crossing to a worldline on its Stokes ray, so nothing fires, and the real crossing stays the only relevant worldline, with $n = 1$.
 
-![The homotopy for the crossing at (-5, 5, 14)](figures/wp4_homotopy_x5_T14.mp4){width=100%}
+**Animation:** [wp6_homotopy_x5_T14.mp4](figures/wp6_homotopy_x5_T14.mp4)
+
+![The homotopy for the crossing at (-5, 5, 14)](figures/wp6_homotopy_x5_T14.mp4){width=100%}
 
 ---
 
@@ -86,6 +88,8 @@ The closed-form action fixes each worldline only up to its windings about the po
 
 **Referenced in:** Section IX
 
-**Animation:** [wp4_homotopy_x5_T22.mp4](figures/wp4_homotopy_x5_T22.mp4)
+The animation shows the jump. The Borel–Padé sum of the series of the complex worldline, at order 44, finds the real crossing in its Borel plane with the Stokes constant $1.02 \pm 0.02$, which the continuation along the path turns into $-1$. At $\theta = 0.577\cdot\pi/2$ the real crossing, $m_0$, crosses the Stokes ray of the complex worldline, $m_1$, the edge glows, and the South-East rule sets $n_0 = -1$. The continued amplitude of $m_0$ carries a sign against the principal branch, so both worldlines enter the propagator with the same weight, as the exact propagator demands. The ratio in the right panel refers to $m_1$ alone and grows once the real crossing dominates.
 
-![The homotopy for the long crossing time at (-5, 5, 22)](figures/wp4_homotopy_x5_T22.mp4){width=100%}
+**Animation:** [wp6_homotopy_x5_T22.mp4](figures/wp6_homotopy_x5_T22.mp4)
+
+![The homotopy for the long crossing time at (-5, 5, 22)](figures/wp6_homotopy_x5_T22.mp4){width=100%}
