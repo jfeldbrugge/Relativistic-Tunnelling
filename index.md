@@ -38,9 +38,11 @@ The closed-form action fixes each worldline only up to its windings about the po
 
 **Referenced in:** Sections VII and IX
 
-**Animation:** [wp4_homotopy_x3_T8.mp4](figures/wp4_homotopy_x3_T8.mp4)
+The animation adds the tower members and their Stokes constants. The Borel–Padé sum of the series of the real worldline, at order 32, sees the complex worldline $m_8$ with the constant $1.11 + 0.06\,\mathrm{i}$, the $+1$ we also find when we carry the constants of $(-5, 5, 22)$ through event space to this event. Three higher-order Stokes events reshape the graph along the path, but no member crosses the Stokes ray of the real worldline, which stays the only relevant one.
 
-![The homotopy for the crossing at (-3, 3, 8)](figures/wp4_homotopy_x3_T8.mp4){width=100%}
+**Animation:** [wp6_homotopy_x3_T8.mp4](figures/wp6_homotopy_x3_T8.mp4)
+
+![The homotopy for the crossing at (-3, 3, 8)](figures/wp6_homotopy_x3_T8.mp4){width=100%}
 
 ---
 
@@ -50,9 +52,11 @@ The closed-form action fixes each worldline only up to its windings about the po
 
 **Referenced in:** Sections III and IX
 
-**Animation:** [wp4_homotopy_x3_T5.mp4](figures/wp4_homotopy_x3_T5.mp4)
+The animation adds the tower members and their Stokes constants at order 32. Five higher-order Stokes events reshape the graph, but the Euclidean worldline $m_1$ keeps its Stokes ray clear and stays the only relevant worldline, as causality demands.
 
-![The homotopy for the spacelike events at (-3, 3, 5)](figures/wp4_homotopy_x3_T5.mp4){width=100%}
+**Animation:** [wp6_homotopy_x3_T5.mp4](figures/wp6_homotopy_x3_T5.mp4)
+
+![The homotopy for the spacelike events at (-3, 3, 5)](figures/wp6_homotopy_x3_T5.mp4){width=100%}
 
 ---
 
