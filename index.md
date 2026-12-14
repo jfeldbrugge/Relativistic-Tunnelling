@@ -16,7 +16,7 @@ include-before:
     ```
 ---
 
-This page accompanies the notes *Relativistic Tunnelling* [link to follow]. A relativistic particle of mass $m$ crosses the static Lorentz scalar barrier $V(x) = V_0\,\mathrm{sech}^2(x/L)$ in $1+1$ dimensions, and its Feynman propagator sums over the worldlines between two events. The animations follow the classical worldlines along a deformation from the free Euclidean particle, where a single worldline contributes beyond doubt, to the physical propagator, and decide which worldlines contribute at five final events. All animations use $m = c = L = 1$, the barrier height $v = V_0/(mc^2) = 0.5$ and the initial event $x_0 = -3$ or $x_0 = -5$.
+This page accompanies the notes *Relativistic Tunnelling* [link to follow]. A relativistic particle of mass $m$ crosses the static Lorentz scalar barrier $V(x) = V_0\,\mathrm{sech}^2(x/L)$ in $1+1$ dimensions, and its Feynman propagator sums over the worldlines between two events. The animations follow the classical worldlines along a deformation from the free Euclidean particle, where a single worldline contributes beyond doubt, to the physical propagator, and decide which worldlines contribute at four final events. All animations use $m = c = L = 1$, the barrier height $v = V_0/(mc^2) = 0.5$ and the initial event $x_0 = -3$ or $x_0 = -5$.
 
 ---
 
@@ -57,18 +57,6 @@ The animation adds the tower members and their Stokes constants at order 32. Fiv
 **Animation:** [wp6_homotopy_x3_T5.mp4](figures/wp6_homotopy_x3_T5.mp4)
 
 ![The homotopy for the spacelike events at (-3, 3, 5)](figures/wp6_homotopy_x3_T5.mp4){width=100%}
-
----
-
-## The reflection at $(x_0, x_1, \Delta t) = (-3, -1, 6)$
-
-**Description:** The final event lies on the near slope of the barrier. The free Euclidean worldline deforms into the real worldline that reflects on the barrier, at $\varepsilon = 1.21245$. Its one-loop amplitude acquires the Maslov phase $e^{-\mathrm{i}\pi/2}$ of the turning point along the deformation, without extra input. Another worldline crosses its Stokes ray at $\theta = 0.163$, but the member of its tower that the jump can switch on ends $3.2$ below in $\mathrm{Re}\,\tau$ and leaves the propagator unchanged. The ratio tends to $1$ as $\hbar$ falls.
-
-**Referenced in:** Section IX / Figure 8
-
-**Animation:** [wp4_homotopy_x-1_T6.mp4](figures/wp4_homotopy_x-1_T6.mp4)
-
-![The homotopy for the reflection at (-3, -1, 6)](figures/wp4_homotopy_x-1_T6.mp4){width=100%}
 
 ---
 
